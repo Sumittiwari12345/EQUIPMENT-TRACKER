@@ -1,0 +1,44 @@
+[
+  {
+    "id": "sample-1",
+    "name": "Filling Machine A1",
+    "type": "Machine",
+    "status": "Active",
+    "lastCleanedDate": "2025-12-15"
+  },
+  {
+    "id": "sample-2",
+    "name": "Mixing Vessel B2",
+    "type": "Vessel",
+    "status": "Under Maintenance",
+    "lastCleanedDate": "2025-12-10"
+  },
+  {
+    "id": "sample-3",
+    "name": "Storage Tank C3",
+    "type": "Tank",
+    "status": "Inactive",
+    "lastCleanedDate": "2025-11-28"
+  },
+  {
+    "id": "sample-4",
+    "name": "Inline Mixer D4",
+    "type": "Mixer",
+    "status": "Active",
+    "lastCleanedDate": "2025-12-12"
+  },
+  {
+    "id": "sample-5",
+    "name": "Packaging Machine E5",
+    "type": "Machine",
+    "status": "Active",
+    "lastCleanedDate": "2025-12-08"
+  },
+  {
+    "id": "sample-6",
+    "name": "Heated Vessel F6",
+    "type": "Vessel",
+    "status": "Under Maintenance",
+    "lastCleanedDate": "2025-12-05"
+  }
+]
